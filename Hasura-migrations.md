@@ -17,7 +17,7 @@ In the `database-service` folder
 hasura migrate apply --endpoint http://localhost:8080
 ```
 
-## Squashing all migrations files into a single one
+## Squash all migrations files into a single one
 
 Following [this blog post](https://blog.hasura.io/resetting-hasura-migrations/),
 
